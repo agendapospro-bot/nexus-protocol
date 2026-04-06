@@ -1,0 +1,33 @@
+# ═══ Antigravity v0.1 — Dependencies ═══
+# Core Framework
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+python-dotenv==1.1.0
+pydantic==2.11.1
+pydantic-settings==2.8.1
+
+# LLM Orchestration
+langgraph==0.3.34
+langchain-core==0.3.51
+langchain-openai==0.2.14
+
+# Vector Memory (Local — no PostgreSQL needed)
+faiss-cpu==1.9.0.post1
+langchain-community==0.3.17
+sentence-transformers==3.4.1
+
+# State Persistence (SQLite-based checkpointer)
+langgraph-checkpoint-sqlite==2.0.6
+
+# Utilities
+httpx==0.28.1
+structlog==25.1.0
+
+# Nexus Bus — Voice & Calls
+SpeechRecognition==3.16.0
+pyttsx3==2.99
+openai==1.109.1
+twilio==9.3.0
+
+# Media Processing
+opencv-python==4.11.2.6
